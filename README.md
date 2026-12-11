@@ -2,7 +2,7 @@
 
 A system for managing a gym's customers, designed with object-oriented programming, with a command-line interface and a graphical interface.
 
-![The desktop app with a made-up customer loaded: id, name, phone, email, username and a masked password, with buttons to add, edit and delete](docs/screenshot.png)
+<img src="docs/screenshot.png" width="376" alt="The desktop app with a made-up customer loaded: id, name, phone, email, username and a masked password, with buttons to add, edit and delete">
 
 ## Features
 
